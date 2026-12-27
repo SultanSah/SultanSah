@@ -27,7 +27,7 @@
 
 | Repository | Focus & Architecture | Stack | Links |
 | :--- | :--- | :---: | :---: |
-| [**muse-evolution-os**](https://github.com/SultanSah/muse-evolution-os) | Universal self-evolution OS for Meta Muse — 6-layer omni-source radar, derivative absorption, zero-token runtime diff hook, 7-view Space UI & rollback ledger | `Python` `HTML/JS` | [Live Space](https://sultansah.github.io/muse-evolution-os/) · [v2.2.0](https://github.com/SultanSah/muse-evolution-os/releases/tag/v2.2.0) |
+| [**muse-evolution-os**](https://github.com/SultanSah/muse-evolution-os) | Universal self-evolution OS for Meta Muse — Dynamic Neural Command Graph Space, portable SHA-256 installer kit, deterministic guardrails, zero-token runtime diff hook & rollback ledger | `Python` `HTML/JS` | [Live Space](https://sultansah.github.io/muse-evolution-os/) · [v3.0.0](https://github.com/SultanSah/muse-evolution-os/releases/tag/v3.0.0) |
 | [**silicon-brain-core**](https://github.com/SultanSah/silicon-brain-core) | 硅基大脑可执行核心：判据插件、类型化判断、公开窗口、哈希链与进程外信任（签名判据产物 + 链头长度锚定，仅标准库） | `Python` | [Source](https://github.com/SultanSah/silicon-brain-core) |
 | [**Taixu-Framework**](https://github.com/SultanSah/Taixu-Framework) | 以“洗髓（上下文修剪）/ 藏经（高维检索）/ 自创功法（沙盒封装）/ 渡劫（红队测试）”为核心机制的自主 AI 代理框架 | `Python` | [Source](https://github.com/SultanSah/Taixu-Framework) |
 | [**CQA-Godhead**](https://github.com/SultanSah/CQA-Godhead) | Economically-optimized multi-agent meta-learning framework | `Python` | [Source](https://github.com/SultanSah/CQA-Godhead) |
