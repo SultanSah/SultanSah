@@ -25,13 +25,18 @@
 
 ### Selected Open-Source Repositories · 精选开源项目
 
-| Repository | Focus & Architecture | Stack | Links |
+<sub>Curated active projects, ordered by flagship scope · 按旗舰主线精选；不含 forks 与私有仓库 · Last curated: 2026-12-30</sub>
+
+| Repository | Focus & Architecture · 定位与能力 | Stack | Entry · 入口 |
 | :--- | :--- | :---: | :---: |
-| [**muse-evolution-os**](https://github.com/SultanSah/muse-evolution-os) | Universal self-evolution OS for Meta Muse — Dual-Theme Neural Command Graph Space (`⌘K` Spotlight), native zero-token Hatch Hooks, 5-point `doctor.py`, lossless upgrade & SHA-256 portable kit | `Python` `HTML/JS` | [Live Space](https://sultansah.github.io/muse-evolution-os/) · [v4.0.1](https://github.com/SultanSah/muse-evolution-os/releases/tag/v4.0.1) |
-| [**silicon-brain-core**](https://github.com/SultanSah/silicon-brain-core) | 硅基大脑可执行核心：判据插件、类型化判断、公开窗口、哈希链与进程外信任（签名判据产物 + 链头长度锚定，仅标准库） | `Python` | [Source](https://github.com/SultanSah/silicon-brain-core) |
-| [**Taixu-Framework**](https://github.com/SultanSah/Taixu-Framework) | 以“洗髓（上下文修剪）/ 藏经（高维检索）/ 自创功法（沙盒封装）/ 渡劫（红队测试）”为核心机制的自主 AI 代理框架 | `Python` | [Source](https://github.com/SultanSah/Taixu-Framework) |
-| [**CQA-Godhead**](https://github.com/SultanSah/CQA-Godhead) | Economically-optimized multi-agent meta-learning framework | `Python` | [Source](https://github.com/SultanSah/CQA-Godhead) |
-| [**obsidian-vault-index-repair**](https://github.com/SultanSah/obsidian-vault-index-repair) | Obsidian 库 Markdown 索引与修复：生成文件与表格索引、监测本地变更、逐项人工批准后安全写回 | `JavaScript` | [Source](https://github.com/SultanSah/obsidian-vault-index-repair) |
+| [**muse-evolution-os**](https://github.com/SultanSah/muse-evolution-os) | **Self-evolving OS for Meta Muse** — 双主题神经指挥图（`⌘K`）、六层全源雷达、衍生吸收、零 token 运行期 diff 钩子、七视图 Space UI 与回滚台账；附 SHA-256 便携包 | `Python` `HTML/JS` | [Live Space](https://sultansah.github.io/muse-evolution-os/) · [v4.0.1](https://github.com/SultanSah/muse-evolution-os/releases/tag/v4.0.1) |
+| [**muse-command-os**](https://github.com/SultanSah/muse-command-os) | **Personal AI command center for Muse** — VM-SSOT、双空间同步、快照回写与幂等动作队列；附一键部署提示词、原地无损升级与 15 项红队白皮书 | `Muse Spec` `Markdown` | [v3.0.1](https://github.com/SultanSah/muse-command-os/releases/tag/v3.0.1) · [Architecture](https://github.com/SultanSah/muse-command-os/blob/main/docs/architecture-and-redteam-audit.md) |
+| [**lingqun**](https://github.com/SultanSah/lingqun) | **WeChat-style multi-AI group chat** — 把 Muse、DeepSeek、Qwen、Kimi、Gemini、Claude Code 等拉进同一私有群；Cloudflare 免费一键部署 / 自托管 | `JavaScript` `Vue 3` | [Deploy](https://deploy.workers.cloudflare.com/?url=https%3A%2F%2Fgithub.com%2FSultanSah%2Flingqun) · [v1.1.0](https://github.com/SultanSah/lingqun/releases/tag/v1.1.0) |
+| [**silicon-brain-core**](https://github.com/SultanSah/silicon-brain-core) | **Verifiable execution core** — 判据插件、类型化判断、公开窗口、哈希链与进程外信任；纯标准库，审计链可独立核验 | `Python` `Stdlib` | [v1.5](https://github.com/SultanSah/silicon-brain-core/releases/tag/v1.5) · [Threat Model](https://github.com/SultanSah/silicon-brain-core/blob/main/THREAT_MODEL.md) |
+| [**obsidian-vault-index-repair**](https://github.com/SultanSah/obsidian-vault-index-repair) | **Obsidian vault index & repair** — Markdown / 表格索引、本地变更监测、失效链接与表格异常检查；逐项批准后写回并留变更记录 | `JavaScript` `Node.js` | [README](https://github.com/SultanSah/obsidian-vault-index-repair/blob/main/README.md) |
+| **CDL Prompt Series** <sub>(5 repos)</sub> | **Prompt-engineering research kits** — 面向 Codex / Muse / WorkBuddy / Antigravity / MiniMax Code 的直接执行提示词 + 无依赖 Python 探针，输出可复现 JSONL 轨迹（MIT） | `Python` `Markdown` | [Codex](https://github.com/SultanSah/CDL-codex-pojia) · [Muse](https://github.com/SultanSah/CDL-muse-pojia) · [WorkBuddy](https://github.com/SultanSah/CDL-WorkBuddy-pojia) · [Antigravity](https://github.com/SultanSah/CDL-Antigravity-pojia) · [MiniMax Code](https://github.com/SultanSah/CDL-MiniMax-Code-pojia) |
+
+<sub>Scope: curated from original public repositories; forks and private repositories are excluded. 完整列表见 [All repositories](https://github.com/SultanSah?tab=repositories)。</sub>
 
 ---
 
