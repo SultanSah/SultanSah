@@ -27,7 +27,7 @@
 
 | Repository | Focus & Architecture | Stack | Links |
 | :--- | :--- | :---: | :---: |
-| [**muse-evolution-os**](https://github.com/SultanSah/muse-evolution-os) | Direct-execution & reflective cognitive self-evolution OS for Meta Muse — Complete 3-Core SOUL × AGENTS × USER Rule-0 Charter, 5-Point Quality Gate & Landmine Linter × Immutable Survival Kernel, 10-Method Thinking & Bayesian Lab & Dual-Theme Space | `Python` `HTML/JS` | [Live Space](https://sultansah.github.io/muse-evolution-os/) · [v5.3.0](https://github.com/SultanSah/muse-evolution-os/releases/tag/v5.3.0) |
+| [**muse-evolution-os**](https://github.com/SultanSah/muse-evolution-os) | Direct-execution & reflective cognitive self-evolution OS for Meta Muse — Complete 4-Core SOUL × AGENTS × USER × MEMORY Charter, 5-Point Quality Gate & Landmine Linter × Immutable Survival Kernel, 10-Method Thinking & Bayesian Lab & Dual-Theme Space | `Python` `HTML/JS` | [Live Space](https://sultansah.github.io/muse-evolution-os/) · [v5.4.0](https://github.com/SultanSah/muse-evolution-os/releases/tag/v5.4.0) |
 | [**silicon-brain-core**](https://github.com/SultanSah/silicon-brain-core) | 硅基大脑可执行核心：判据插件、类型化判断、公开窗口、哈希链与进程外信任（签名判据产物 + 链头长度锚定，仅标准库） | `Python` | [Source](https://github.com/SultanSah/silicon-brain-core) |
 | [**Taixu-Framework**](https://github.com/SultanSah/Taixu-Framework) | 以“洗髓（上下文修剪）/ 藏经（高维检索）/ 自创功法（沙盒封装）/ 渡劫（红队测试）”为核心机制的自主 AI 代理框架 | `Python` | [Source](https://github.com/SultanSah/Taixu-Framework) |
 | [**CQA-Godhead**](https://github.com/SultanSah/CQA-Godhead) | Economically-optimized multi-agent meta-learning framework | `Python` | [Source](https://github.com/SultanSah/CQA-Godhead) |
